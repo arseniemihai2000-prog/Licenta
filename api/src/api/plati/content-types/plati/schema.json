@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "platis",
+  "info": {
+    "singularName": "plati",
+    "pluralName": "platis",
+    "displayName": "Plati",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Pret": {
+      "type": "integer"
+    },
+    "sarcina": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::sarcini.sarcini"
+    },
+    "Stare": {
+      "type": "enumeration",
+      "enum": [
+        "Trimis",
+        "Platit",
+        "Primit"
+      ]
+    }
+  }
+}

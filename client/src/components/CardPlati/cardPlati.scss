@@ -1,0 +1,28 @@
+.plati{
+    margin: 30px 50px 0px 50px;
+    //display:contents;
+    
+    h2{
+        font-size: 20px;
+        margin-left: 40px;
+    }
+
+    h3{
+        font-size: 18px;
+        font-weight: 400;
+        margin-left: 25px;
+    }
+    .platitbtn{
+        width: 140px;
+        background-color: #58b4cb;
+        font-weight: bold;
+        color: rgb(65, 65, 65);
+        border: none;
+        padding:  0px 30px;
+        border-radius: 7px;
+        position: absolute;
+        right: 10px;
+        height: 35px;
+        margin-top: -40px;
+    }
+}

@@ -1,0 +1,76 @@
+.sarcinicard{
+    margin: 30px 50px 0px 50px;
+    //display:contents;
+    
+    h2{
+        font-size: 20px;
+        margin-left: 40px;
+    }
+
+    h3{
+        font-size: 18px;
+        font-weight: 400;
+        margin-left: 25px;
+    }
+
+    .finalizarebtn{
+        width: 140px;
+        background-color: #58b4cb;
+        font-weight: bold;
+        color: rgb(65, 65, 65);
+        border: none;
+        padding:  0px 30px;
+        border-radius: 7px;
+        position: absolute;
+        right: 10px;
+        height: 50px;
+        margin-top: -63px;
+    }
+    
+    .refuzbtn{
+        width: 140px;
+        background-color: #58b4cb;
+        font-weight: bold;
+        color: rgb(65, 65, 65);
+        border: none;
+        padding:  0px 30px;
+        border-radius: 7px;
+        position: absolute;
+        right: 10px;
+        height: 50px;
+        margin-top: -7px;
+    }
+
+    .accbtn{
+        width: 140px;
+        background-color: #58b4cb;
+        font-weight: bold;
+        color: rgb(65, 65, 65);
+        border: none;
+        padding:  0px 30px;
+        border-radius: 7px;
+        position: absolute;
+        right: 10px;
+        height: 50px;
+        margin-top: -40px;
+    }
+
+    .finbtn{
+        width: 140px;
+        background-color: #58b4cb;
+        font-weight: bold;
+        color: rgb(65, 65, 65);
+        border: none;
+        padding:  0px 30px;
+        border-radius: 7px;
+        position: absolute;
+        right: 10px;
+        height: 50px;
+        margin-top: -15px;
+        margin-right: 30px;
+    }
+
+    input{
+        margin-top: -60px;
+    }
+}

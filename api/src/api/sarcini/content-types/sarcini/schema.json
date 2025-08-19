@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sarcinis",
+  "info": {
+    "singularName": "sarcini",
+    "pluralName": "sarcinis",
+    "displayName": "Sarcini",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Task": {
+      "type": "string"
+    },
+    "receive": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "send": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "stare": {
+      "type": "enumeration",
+      "enum": [
+        "Trimis",
+        "Acceptat",
+        "Finalizat",
+        "PlataPrimita",
+        "Anulat"
+      ]
+    },
+    "locatie": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::camere.camere"
+    }
+  }
+}

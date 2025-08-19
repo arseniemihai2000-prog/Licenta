@@ -1,0 +1,47 @@
+.navbar{
+    height: 60px;
+    background-color: #4a9db2;
+    position: sticky;
+    height: 100%;
+    top: 0px;
+    z-index: 9999;
+    margin-bottom: 10px;
+    img{
+        height: 30px;
+    }
+
+    .wrapper{
+        padding: 0px 30px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .item{
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+    }
+
+    .left{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+    .right{
+        position: absolute;
+        right: 20px;
+    }
+
+    .account{
+        border: none !important;
+    }
+
+    .custom-toggle {
+        border: none !important;
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+        margin-left: -15px;
+    }
+    
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cameres",
+  "info": {
+    "singularName": "camere",
+    "pluralName": "cameres",
+    "displayName": "Camere"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "NumeCamera": {
+      "type": "string"
+    },
+    "Etaj": {
+      "type": "integer"
+    },
+    "locatie": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::locatie.locatie",
+      "inversedBy": "cameres"
+    }
+  }
+}

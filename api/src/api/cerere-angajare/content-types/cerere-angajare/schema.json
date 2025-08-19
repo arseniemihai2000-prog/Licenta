@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cerere_angajares",
+  "info": {
+    "singularName": "cerere-angajare",
+    "pluralName": "cerere-angajares",
+    "displayName": "CerereAngajare"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "CerereSef": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "CerereAngajat": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "Stare": {
+      "type": "enumeration",
+      "enum": [
+        "Trimis",
+        "Acceptat",
+        "Refuzat"
+      ]
+    }
+  }
+}

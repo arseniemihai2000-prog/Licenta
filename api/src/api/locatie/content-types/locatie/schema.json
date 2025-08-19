@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "locaties",
+  "info": {
+    "singularName": "locatie",
+    "pluralName": "locaties",
+    "displayName": "Locatie",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Nume": {
+      "type": "string"
+    },
+    "NrCamere": {
+      "type": "integer"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "locaties"
+    },
+    "cameres": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::camere.camere",
+      "mappedBy": "locatie"
+    },
+    "Adresa": {
+      "type": "string"
+    }
+  }
+}
